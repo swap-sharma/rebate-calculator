@@ -81,21 +81,21 @@ Clicks "Show Me My Rebates →"
 ### Initial State
 The calculator on page load — category selector and contact information fields ready for input.
 
-![Initial State](https://prototypes.stagingwave.site/rebateprogram/Initial.png)
+![Initial State](https://plugins.stagingwave.site/rebate-calculator/Initial.png)
 
 ---
 
 ### All Fields Filled — Building Panel
 User has selected all categories and filled in their details. The right-hand "Building…" panel shows every added category with a ✓ Added badge.
 
-![All Fields Filled](https://prototypes.stagingwave.site/rebateprogram/All_Fields_filled.png)
+![All Fields Filled](https://plugins.stagingwave.site/rebate-calculator/All_Fields_filled.png)
 
 ---
 
 ### Final Submission & Results
 After clicking "Show Me My Rebates →", the right panel switches to "Your Rebates" showing an itemised breakdown per category and the **Total Max Saving** highlighted in teal.
 
-![Final Submission and Results](https://prototypes.stagingwave.site/rebateprogram/Final_submission_and_Result.png)
+![Final Submission and Results](https://plugins.stagingwave.site/rebate-calculator/Final_submission_and_Result.png)
 
 ---
 
